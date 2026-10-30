@@ -21,8 +21,21 @@ I enjoy turning ideas into projects, learning quickly in new environments, and i
 <table width="100%" cellpadding="14">
   <tr>
     <td width="230" valign="top">
-      <strong>May 2025 - Aug 2025</strong><br>
+      <strong>May 2026 - Nov 2026</strong><br>
       <img src="https://img.shields.io/badge/Latest-Featured%20Role-0A66C2?style=flat-square" alt="Latest featured role badge">
+    </td>
+    <td valign="top">
+      <strong>Seagate</strong><br>
+      Software Engineer Intern<br>
+      Singapore<br><br>
+      <img src="https://img.shields.io/badge/Focus-Software%20Engineering-059669?style=flat-square" alt="Software engineering focus badge">
+      <img src="https://img.shields.io/badge/Domain-Manufacturing%20Automation-DC2626?style=flat-square" alt="Manufacturing automation domain badge">
+    </td>
+  </tr>
+  <tr>
+    <td width="230" valign="top">
+      <strong>May 2025 - Aug 2025</strong><br>
+      <img src="https://img.shields.io/badge/Previous-Featured%20Role-64748B?style=flat-square" alt="Previous featured role badge">
     </td>
     <td valign="top">
       <strong>CyberArmy</strong><br>
