@@ -86,14 +86,12 @@ Computer Science student at the National University of Singapore. I build bots, 
 | [Discord Music Bot](https://github.com/ArrickGit/discord-bot) | Self-hosted, multi-server music bot for YouTube, SoundCloud and Spotify links that learns each user's taste to pick songs | Python, SQLite, Docker |
 | [Rift Rush](https://github.com/ArrickGit/Rift-Rush) | 2.5D action roguelite for Roblox with server-authoritative combat, weapon reforging and rebirths | Luau, Rojo |
 | [Agent Workflows on OpenClaw](https://github.com/ArrickGit/openclaw-agent-system) | Write-up and simulated demos of my scheduled agent workflows, with validation, deduplication and safe failure, built on the open-source OpenClaw | Python |
-| [Marketplace Monitor](https://github.com/ArrickGit/marketplace-monitor) ([live](https://marketplace-monitor-blue.vercel.app)) | Dashboard of Singapore marketplace price history with simple short-term forecasts | JavaScript, Vercel |
-| [RecruiterPlus](https://github.com/AY2526S2-CS2103-F09-2/tp) | Desktop app for managing interview details, built in a team of 5 for NUS CS2103 on top of AddressBook-Level3 | Java |
-| [Bless You Bot](https://github.com/ArrickGit/Sneeze-Bless-Telegram-Bot) | Telegram group game that scores who says "bless you" first | Python, FastAPI, MongoDB |
+| [Custom Memory Card Game](https://github.com/ArrickGit/Custom-Memory-Card-Game) | Timed memory game with a scoreboard, playable with built-in images or 8 of your own | Unity, C# |
+| [RecruiterPlus](https://github.com/AY2526S2-CS2103-F09-2/tp) | Group project for NUS module CS2103: a desktop app for managing interview details, built by a team of 5 on top of AddressBook-Level3 | Java |
 
 <details>
 <summary>Earlier coursework and projects</summary>
 
-- [Custom Memory Card Game](https://github.com/ArrickGit/Custom-Memory-Card-Game): memory game with your own pictures as the cards (ASP.NET)
 - [AI/ML Project A](https://github.com/ArrickGit/TP_AIML_ProjectA) and [Project B](https://github.com/ArrickGit/TP_AIML_ProjectB): Temasek Polytechnic coursework (Jupyter)
 - [Stamp Catalogue](https://github.com/ArrickGit/TP_Java_StampCatalogue): object-oriented Java coursework
 - [C Final Project](https://github.com/ArrickGit/TP_C_FinalProject): C programming coursework
