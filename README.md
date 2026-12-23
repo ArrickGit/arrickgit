@@ -1,23 +1,29 @@
-# Arrick Ang
+# Hi, I'm Arrick 👋
 
-Computer Science student at the National University of Singapore (NUS) with a strong interest in building practical software and learning how technology can solve real-world problems.
+Computer Science student at the National University of Singapore. I build bots, games and automation tools, and most recently interned as a software engineer at Seagate.
 
-I enjoy turning ideas into projects, learning quickly in new environments, and improving through iteration.
-
-## About Me
-
-- Student: NUS Computer Science (Year 2)
-- Interests: AI/ML, software engineering, web development, cybersecurity, and applied automation
-- Mindset: Fast learner, growth-focused, and open to challenging projects
-- Goal: Build strong engineering fundamentals while exploring impactful product ideas
+**Open to** internships and collaborative projects · [LinkedIn](https://www.linkedin.com/in/arrick-ang-7628991b2/)
 
 ## Tech Stack
 
+**Languages**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Luau](https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=luau&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+**Tools and data**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Internship Timeline
+## Experience
+
 <table width="100%" cellpadding="14">
   <tr>
     <td width="230" valign="top">
@@ -73,31 +79,27 @@ I enjoy turning ideas into projects, learning quickly in new environments, and i
   </tr>
 </table>
 
-## Areas I Am Exploring
+## Featured Projects
 
-- Machine learning and AI project workflows
-- Backend logic and clean object-oriented design
-- Database design and data-driven applications
-- Building useful tools and bots with practical impact
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Discord Music Bot](https://github.com/ArrickGit/discord-bot) | Self-hosted, multi-server music bot for YouTube, SoundCloud and Spotify links that learns each user's taste to pick songs | Python, SQLite, Docker |
+| [Rift Rush](https://github.com/ArrickGit/Rift-Rush) | 2.5D action roguelite for Roblox with server-authoritative combat, weapon reforging and rebirths | Luau, Rojo |
+| [Agent Workflows on OpenClaw](https://github.com/ArrickGit/openclaw-agent-system) | Write-up and simulated demos of my scheduled agent workflows, with validation, deduplication and safe failure, built on the open-source OpenClaw | Python |
+| [Marketplace Monitor](https://github.com/ArrickGit/marketplace-monitor) ([live](https://marketplace-monitor-blue.vercel.app)) | Dashboard of Singapore marketplace price history with simple short-term forecasts | JavaScript, Vercel |
+| [RecruiterPlus](https://github.com/AY2526S2-CS2103-F09-2/tp) | Desktop app for managing interview details, built in a team of 5 for NUS CS2103 on top of AddressBook-Level3 | Java |
+| [Bless You Bot](https://github.com/ArrickGit/Sneeze-Bless-Telegram-Bot) | Telegram group game that scores who says "bless you" first | Python, FastAPI, MongoDB |
 
-## Selected Projects
+<details>
+<summary>Earlier coursework and projects</summary>
 
-- [Sneeze-Bless-Telegram-Bot](https://github.com/ArrickGit/Sneeze-Bless-Telegram-Bot): Fun little telegram bot focused on automation and messaging workflows.
-- [Custom-Memory-Card-Game](https://github.com/ArrickGit/Custom-Memory-Card-Game): Interactive game project focused on logic and user interaction.
-- [TP_AIML_ProjectA](https://github.com/ArrickGit/TP_AIML_ProjectA): AI/ML coursework project.
-- [TP_AIML_ProjectB](https://github.com/ArrickGit/TP_AIML_ProjectB): AI/ML coursework project.
-- [TP_Java_StampCatalogue](https://github.com/ArrickGit/TP_Java_StampCatalogue): Java project with object-oriented design and data handling.
-- [TP_C_FinalProject](https://github.com/ArrickGit/TP_C_FinalProject): C-based final project focused on core programming fundamentals.
+- [Custom Memory Card Game](https://github.com/ArrickGit/Custom-Memory-Card-Game): memory game with your own pictures as the cards (ASP.NET)
+- [AI/ML Project A](https://github.com/ArrickGit/TP_AIML_ProjectA) and [Project B](https://github.com/ArrickGit/TP_AIML_ProjectB): Temasek Polytechnic coursework (Jupyter)
+- [Stamp Catalogue](https://github.com/ArrickGit/TP_Java_StampCatalogue): object-oriented Java coursework
+- [C Final Project](https://github.com/ArrickGit/TP_C_FinalProject): C programming coursework
+
+</details>
 
 ## GitHub Snapshot
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=ArrickGit&theme=default)](https://git.io/streak-stats)
-
-## Connect
-
-- LinkedIn: [arrick-ang-7628991b2](https://www.linkedin.com/in/arrick-ang-7628991b2/)
-- GitHub: [ArrickGit](https://github.com/ArrickGit)
-
-## Open To
-
-Internships, collaborative student projects, and opportunities where I can contribute while growing as a software engineer.
